@@ -1,0 +1,24 @@
+{
+  "name": "NexusExecutor",
+  "tree": {
+    "$className": "DataModel",
+    "ReplicatedStorage": {
+      "$className": "ReplicatedStorage"
+    },
+    "ServerScriptService": {
+      "$className": "ServerScriptService",
+      "NexusConsole": {
+        "$path": "src/ServerScriptService/NexusConsole.server.lua"
+      }
+    },
+    "StarterPlayer": {
+      "$className": "StarterPlayer",
+      "StarterPlayerScripts": {
+        "$className": "StarterPlayerScripts",
+        "NexusConsoleClient": {
+          "$path": "src/StarterPlayer/StarterPlayerScripts/NexusConsole.client.lua"
+        }
+      }
+    }
+  }
+}
